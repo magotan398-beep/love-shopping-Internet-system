@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" modified="2026-04-25T00:00:00.000Z" agent="Codex" version="24.7.17" type="device">
+  <diagram id="usecase-v2" name="Page-1">
+    <mxGraphModel dx="1800" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="sys" value="爱购电商系统（基于当前路由模块命名）" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="260" y="40" width="1480" height="1040" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actor_user" value="用户（yonghu）" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="70" y="220" width="60" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_seller" value="商家（shangjia）" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="70" y="500" width="60" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="actor_admin" value="管理员" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="70" y="790" width="60" height="120" as="geometry" />
+        </mxCell>
+
+        <mxCell id="u1" value="home（首页）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="360" y="120" width="180" height="60" as="geometry" /></mxCell>
+        <mxCell id="u2" value="/login（登录）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="360" y="200" width="180" height="60" as="geometry" /></mxCell>
+        <mxCell id="u3" value="/yonghuRegister（注册）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="360" y="280" width="180" height="60" as="geometry" /></mxCell>
+        <mxCell id="u4" value="shangpinxinxiList" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="360" y="360" width="180" height="60" as="geometry" /></mxCell>
+        <mxCell id="u5" value="cartList（购物车）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="360" y="440" width="180" height="60" as="geometry" /></mxCell>
+        <mxCell id="u6" value="order_confirm（确认下单）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="360" y="520" width="220" height="60" as="geometry" /></mxCell>
+        <mxCell id="u7" value="ordersList（我的订单）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="360" y="600" width="200" height="60" as="geometry" /></mxCell>
+        <mxCell id="u8" value="addressList（收货地址）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="360" y="680" width="210" height="60" as="geometry" /></mxCell>
+        <mxCell id="u9" value="storeupList（收藏）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="360" y="760" width="190" height="60" as="geometry" /></mxCell>
+        <mxCell id="u10" value="yonghuCenter（个人中心）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="360" y="840" width="220" height="60" as="geometry" /></mxCell>
+
+        <mxCell id="s1" value="shangpinxinxiAdd（发布商品）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="720" y="420" width="240" height="60" as="geometry" /></mxCell>
+        <mxCell id="s2" value="shangpinxinxiList（商品管理）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="720" y="500" width="240" height="60" as="geometry" /></mxCell>
+        <mxCell id="s3" value="ordersList（订单处理）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="720" y="580" width="220" height="60" as="geometry" /></mxCell>
+        <mxCell id="s4" value="shangjiaCenter（商家中心）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="720" y="660" width="220" height="60" as="geometry" /></mxCell>
+
+        <mxCell id="a1" value="newsList（公告管理）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="1080" y="250" width="210" height="60" as="geometry" /></mxCell>
+        <mxCell id="a2" value="yonghuList（用户管理）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="1080" y="330" width="210" height="60" as="geometry" /></mxCell>
+        <mxCell id="a3" value="shangjiaList（商家管理）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="1080" y="410" width="210" height="60" as="geometry" /></mxCell>
+        <mxCell id="a4" value="shangpinfenleiList（分类管理）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="1080" y="490" width="250" height="60" as="geometry" /></mxCell>
+        <mxCell id="a5" value="shangpinxinxiList（商品审核）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="1080" y="570" width="250" height="60" as="geometry" /></mxCell>
+        <mxCell id="a6" value="ordersList（订单监管）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="1080" y="650" width="220" height="60" as="geometry" /></mxCell>
+        <mxCell id="a7" value="rechargeRecordList（充值记录）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="1080" y="730" width="250" height="60" as="geometry" /></mxCell>
+        <mxCell id="a8" value="syslogList（系统日志）" style="ellipse;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=none;" vertex="1" parent="1"><mxGeometry x="1080" y="810" width="220" height="60" as="geometry" /></mxCell>
+
+        <mxCell id="i1" value="&lt;&lt;include&gt;&gt;" style="dashed=1;endArrow=block;endFill=0;strokeColor=#000000;" edge="1" parent="1" source="u2" target="u3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="i2" value="&lt;&lt;include&gt;&gt;" style="dashed=1;endArrow=block;endFill=0;strokeColor=#000000;" edge="1" parent="1" source="u6" target="u7"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="i3" value="&lt;&lt;include&gt;&gt;" style="dashed=1;endArrow=block;endFill=0;strokeColor=#000000;" edge="1" parent="1" source="u4" target="u9"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="eu1" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_user" target="u1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eu2" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_user" target="u2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eu3" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_user" target="u4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eu4" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_user" target="u5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eu5" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_user" target="u6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eu6" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_user" target="u8"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="eu7" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_user" target="u10"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="es1" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_seller" target="s1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="es2" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_seller" target="s2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="es3" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_seller" target="s3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="es4" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_seller" target="s4"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+        <mxCell id="ea1" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_admin" target="a1"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ea2" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_admin" target="a2"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ea3" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_admin" target="a3"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ea4" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_admin" target="a4"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ea5" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_admin" target="a5"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ea6" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_admin" target="a6"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ea7" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_admin" target="a7"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="ea8" style="endArrow=block;endFill=1;strokeColor=#000000;" edge="1" parent="1" source="actor_admin" target="a8"><mxGeometry relative="1" as="geometry" /></mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
